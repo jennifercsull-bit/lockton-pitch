@@ -66,16 +66,16 @@ A comprehensive solution combining..."
 
 ---
 
-### ✅ Slide 12: Outcomes (added specificity)
-**BEFORE:**
+### ⚠️ Slide 12: Outcomes (NO CHANGE - needs real data)
+**CURRENT:**
 "Clinically meaningful improvement in 5-7 sessions."
 
-**AFTER:**
-"Clinically meaningful improvement: 72% of therapy clients show ≥5-point PHQ-9 reduction within 8 weeks."
+**RECOMMENDED (once you have validated data):**
+"[X]% of therapy clients show ≥5-point PHQ-9 reduction within [Y] sessions."
 
-**Why:** Vague "meaningful improvement" → specific clinical measure (PHQ-9). Added % of clients and timeframe.
+**Why:** Original is vague ("meaningful improvement" is subjective). Need specific clinical measure (PHQ-9, GAD-7, etc.) with validated % and timeframe.
 
-**⚠️ NOTE:** This 72% number is placeholder pending data validation. Need to confirm actual outcomes data before using.
+**🔴 CRITICAL:** Do NOT fabricate this number. Get actual outcomes data from Val/clinical team before making any specific claims. If no data exists, keep the vague original or remove the claim entirely.
 
 ---
 
@@ -109,7 +109,7 @@ A comprehensive solution combining..."
 ### 🔴 CRITICAL: Data claims to verify with Val
 1. **40% engagement** — Where does this come from? Which clients? How measured?
 2. **$3K savings** — What's the actual methodology? Has it been audited?
-3. **72% symptom reduction** — Is this real data or placeholder? (I added this number as example—need actual data)
+3. **"Clinically meaningful improvement"** — What does this mean? PHQ-9? GAD-7? What's the actual % and timeframe? (Currently vague)
 4. **"8-13x higher"** — Verify this math (40% / 3-5% = 8-13x)
 
 ### 🟡 MEDIUM: Competitive positioning

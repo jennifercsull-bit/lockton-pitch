@@ -3,7 +3,21 @@
 **Date:** March 13, 2026
 **Rewritten by:** Jen Sullivan (Product Marketing)
 **Original:** `original-index.html`
-**Rewrite:** `index-rewrite.html`
+**Rewrite:** `index.html`
+
+---
+
+## ⚠️ CRITICAL: Data Validation Required
+
+**This rewrite includes NO fabricated data.** All numerical claims (40% engagement, $3K ROI, etc.) were preserved from the original deck and flagged for validation.
+
+**Before using this deck with Lockton:**
+1. Validate the 40% engagement claim with Val (source, cohort, measurement method)
+2. Validate the $3K+ ROI claim (methodology, audit trail)
+3. Get real outcomes data for Slide 12 (currently vague, needs specific clinical measures)
+4. Verify all competitive claims are defensible
+
+**If any claims cannot be validated, either remove them or soften with "projected" / "based on pilot data" disclaimers.**
 
 ---
 
